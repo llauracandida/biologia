@@ -1,0 +1,1 @@
+Coloque aqui arquivos .glb criados no Blender ou baixados de bibliotecas 3D.
